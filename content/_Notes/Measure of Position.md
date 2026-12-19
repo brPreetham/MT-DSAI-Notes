@@ -1,0 +1,45 @@
+---
+Semester:
+  - Sem 1
+Subject:
+  - AMES
+Session:
+  - Session 01
+Module:
+  - 06.Descriptive Statistics
+SubModule:
+  - "02."
+Status:
+  - Done
+DueDate:
+tags:
+  - "#MTech"
+  - "#DSAI"
+  - "#AMES"
+---
+> [!NOTE] Definition
+> This data description metric applies to individual data items to describe the position of the metric in the data distribution.
+
+
+``` mermaid
+graph LR
+Z[[Measure of Position]]
+A[[Quartiles]]
+B[[Deciles]]
+C[[Percentiles]]
+D[[Z-Score]]
+Z --> A
+Z --> B
+Z --> C
+Z --> D
+
+class Z,A,B,C,D,E internal-link;
+```
+
+
+----
+# References
+Derived From :: [[Descriptive Statistics]]
+Related To ::
+Leads To ::
+Opposes ::

@@ -1,0 +1,14 @@
+This is a test file. 
+The content are really dummy.
+Testing for the python program
+FIle handling check
+For my Python for data science course. 
+Python is such a cool language to work with.
+I really like python
+This is a test file. 
+The content are really dummy.
+Testing for the python program
+FIle handling check
+For my Python for data science course. 
+Python is such a cool language to work with.
+I really like python

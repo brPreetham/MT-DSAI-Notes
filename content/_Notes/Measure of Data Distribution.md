@@ -1,0 +1,50 @@
+---
+Semester:
+  - Sem 1
+Subject:
+  - AMES
+Session:
+  - Session 01
+Module:
+  - 06.Descriptive Statistics
+SubModule:
+  - "05."
+Status:
+  - Done
+DueDate:
+tags:
+  - "#MTech"
+  - "#DSAI"
+  - "#AMES"
+aliases:
+  - Data Visualization
+---
+
+> [!NOTE] Definition
+> Visualizing how data is distributed in the range.
+
+```mermaid
+graph LR
+D[Measure of Data Distribution]
+
+
+L[Histogram]
+M[BoxPlot]
+N[Piechart]
+O[ScatterPlot]
+
+
+D --> L
+D --> M
+D --> N
+D --> O
+
+class D,L,M,N,O internal-link;
+```
+
+----
+# References
+Derived From :: [[Descriptive Statistics]]
+Related To ::
+Leads To :: [[Histogram]]   [[BoxPlot]]  [[ScatterPlot]]   
+Opposes :: 

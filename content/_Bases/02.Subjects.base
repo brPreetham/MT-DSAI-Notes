@@ -1,0 +1,52 @@
+filters:
+  and:
+    - file.inFolder("_Notes")
+views:
+  - type: table
+    name: 01.PDS
+    filters:
+      and:
+        - Subject == ["PDS"]
+    groupBy:
+      property: Module
+      direction: ASC
+    order:
+      - file.name
+      - Module
+      - SubModule
+    sort:
+      - property: SubModule
+        direction: ASC
+      - property: file.name
+        direction: DESC
+      - property: Module
+        direction: ASC
+      - property: CreatedDate
+        direction: ASC
+    columnSize:
+      file.name: 273
+      note.Module: 226
+  - type: table
+    name: 02.AMES
+    filters:
+      and:
+        - Subject == ["AMES"]
+        - Status == ["Done"]
+    groupBy:
+      property: Module
+      direction: ASC
+    order:
+      - file.name
+      - Subject
+      - Session
+      - Module
+      - SubModule
+    sort:
+      - property: Session
+        direction: ASC
+      - property: Module
+        direction: ASC
+      - property: SubModule
+        direction: ASC
+    columnSize:
+      note.Module: 412

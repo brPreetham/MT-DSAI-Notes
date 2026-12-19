@@ -1,0 +1,21 @@
+filters:
+  or:
+    - Status == ["TODO"]
+    - Status == ["InProgress"]
+views:
+  - type: table
+    name: Tasks
+    groupBy:
+      property: Subject
+      direction: ASC
+    order:
+      - file.name
+      - Subject
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Tasks & Ideas
+    sort:
+      - property: file.name
+        direction: ASC
