@@ -1,0 +1,7 @@
+{
+  "id": "typst-math",
+  "name": "Typst Math",
+  "version": "1.0.0",
+  "description": "Renders Typst inline/block math and typst code blocks to SVG with MathJax fallback.",
+  "hooks": "index.js"
+}

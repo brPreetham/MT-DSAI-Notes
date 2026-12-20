@@ -1,13 +1,19 @@
-body {
-    /***
-      ADD YOUR CUSTOM STYLING HERE. (INSIDE THE body {...} section.)
-      IT WILL TAKE PRECEDENCE OVER THE STYLING IN THE STYLE.CSS FILE.
-   ***/
-    //  background-color: white;
-    //  .content {
-    //   font-size: 14px;
-    //  }
-    //  h1 {
-    //   color: black;
-    //  }
+.theme-dark .typst-math-inline svg,
+.theme-dark .typst-math-block svg,
+.theme-dark .typst-code-block svg {
+  filter: invert(0.9);
 }
+
+.typst-math-inline svg {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.typst-math-block,
+.typst-code-block {
+  display: flex;
+  justify-content: center;
+  margin: 1rem 0;
+  overflow-x: auto;
+}
+
