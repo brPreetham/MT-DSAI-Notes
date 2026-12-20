@@ -6,8 +6,8 @@ function compileTypstMath(code, isDisplay) {
   // Typst requires spaces inside  ...  for display (block) math,
   // and no inner spaces for inline math.
   const wrapped = isDisplay
-    ? `#set page(width: auto, height: auto, margin: 4pt)\n$ ${code.trim()} $`
-    : `#set page(width: auto, height: auto, margin: 1pt)\n$${code.trim()}$`;
+    ? `#set page(width: auto, height: auto, margin: 4pt)\n#set text(size: 22pt)\n$ ${code.trim()} $`
+    : `#set page(width: auto, height: auto, margin: 1pt)\n#set text(size: 22pt)\n$${code.trim()}$`;
 
   const svg = compiler.svg({ mainFileContent: wrapped });
   const cls = isDisplay ? "typst-math-block" : "typst-math-inline";
