@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/notes/pds-home-page/","tags":["gardenEntry"],"dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/notes/pds-home-page/","tags":["gardenEntry"],"dg-note-properties":{"publish":true,"slug":"ZpKPZxFSt1"}}
 ---
 
 ```base
