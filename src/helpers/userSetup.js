@@ -4,34 +4,40 @@ function userMarkdownSetup(md) {
   const typstMath = typstMathModule.default || typstMathModule;
 
   md.use(typstMath);
+
+  // Fall back to raw $...$ or $$...$$ when Typst fails to compile
+  const wrapWithRawFallback = (ruleName, delimiter) => {
+    const origRule = md.renderer.rules[ruleName];
+    if (!origRule) return;
+
+    md.renderer.rules[ruleName] = function (tokens, idx, options, env, self) {
+      const token = tokens[idx];
+      const rawFallback = `${delimiter}${token.content}${delimiter}`;
+
+      try {
+        const rendered = origRule(tokens, idx, options, env, self);
+        // @lowmst/markdown-it-typst-math outputs red error text without <svg> on syntax errors
+        if (
+          !rendered ||
+          !rendered.includes("<svg") ||
+          rendered.includes("unknown variable:") ||
+          rendered.includes("hints:")
+        ) {
+          return md.utils.escapeHtml(rawFallback);
+        }
+        return rendered;
+      } catch (err) {
+        return md.utils.escapeHtml(rawFallback);
+      }
+    };
+  };
+
+  wrapWithRawFallback("math_inline", "$");
+  wrapWithRawFallback("math_block", "$$");
 }
 
 function userEleventySetup(eleventyConfig) {
-  let cachedFaviconHtml = null;
-
-  eleventyConfig.on("eleventy.before", () => {
-    cachedFaviconHtml = null;
-  });
-
-  // Intercept eleventy-plugin-gen-favicons before .eleventy.js registers it
-  const origAddPlugin = eleventyConfig.addPlugin.bind(eleventyConfig);
-  eleventyConfig.addPlugin = function (plugin, options) {
-    if (plugin && typeof plugin === "function" && plugin.toString().includes("favicons")) {
-      eleventyConfig.addNunjucksAsyncShortcode("favicons", async function (src, opts) {
-        if (!cachedFaviconHtml) {
-          const genFavicons = require("eleventy-plugin-gen-favicons/favicon-gen");
-          cachedFaviconHtml = genFavicons(src, {
-            outputDir: "./dist",
-            ...options,
-            ...opts,
-          });
-        }
-        return await cachedFaviconHtml;
-      });
-      return;
-    }
-    return origAddPlugin(plugin, options);
-  };
+  // Handled in .eleventy.js
 }
 
 exports.userMarkdownSetup = userMarkdownSetup;

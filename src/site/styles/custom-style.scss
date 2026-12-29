@@ -77,3 +77,11 @@ pre.mermaid,
   fill: var(--background-primary, #1e2729) !important;
   color: var(--text-normal, #dcddde) !important;
 }
+
+/* Widen note content and tighten sidebar spacing */
+body {
+  --dg-content-max-width: 950px;
+  --dg-filetree-width: 260px;
+  --dg-filetree-gap: 40px;
+  --dg-sidebar-gap: 40px;
+}
