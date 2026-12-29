@@ -1,19 +1,79 @@
-.theme-dark .typst-math-inline svg,
-.theme-dark .typst-math-block svg,
-.theme-dark .typst-code-block svg {
-  filter: invert(0.9);
+.tsel span, .tsel {
+    left: 0;
+    position: fixed;
+    text-align: justify;
+    white-space: nowrap;
+    width: 100%;
+    height: 100%;
+    text-align-last: justify;
+    color: transparent !important;
+    background: transparent !important;
+    white-space: pre;
+}
+.tsel span::-moz-selection, .tsel::-moz-selection {
+    color: transparent;
+    background: #7db9dea0;
+}
+.tsel span::selection, .tsel::selection {
+    color: transparent;
+    background: #7db9dea0;
 }
 
-.typst-math-inline svg {
-  display: inline-block;
-  vertical-align: middle;
+/* Automatically match your Digital Garden's theme text color (light & dark mode) */
+.typst-doc path.outline_glyph {
+    fill: var(--text-normal, #dcddde) !important;
+}
+.typst-doc path.typst-shape {
+    stroke: var(--text-normal, #dcddde) !important;
 }
 
-.typst-math-block,
-.typst-code-block {
-  display: flex;
-  justify-content: center;
-  margin: 1rem 0;
-  overflow-x: auto;
+/* Match all Typst SVG glyphs and shapes to your Digital Garden text color */
+.typst-doc path.outline_glyph,
+.typst-doc use,
+.typst-doc g[fill="#000000"],
+.typst-doc path[fill="#000000"],
+.typst-doc path[fill="#000"] {
+    fill: var(--text-normal, #dcddde) !important;
 }
 
+.typst-doc path.typst-shape,
+.typst-doc path[stroke="#000000"],
+.typst-doc path[stroke="#000"] {
+    stroke: var(--text-normal, #dcddde) !important;
+}
+
+/* Make Mermaid diagram containers and SVGs transparent */
+.mermaid,
+pre.mermaid,
+.mermaid svg {
+  background-color: transparent !important;
+  background: transparent !important;
+}
+
+/* Brighten all Mermaid connecting lines and edges for dark backgrounds */
+.mermaid .edgePaths path,
+.mermaid .edgePath .path,
+.mermaid .flowchart-link,
+.mermaid path.transition,
+.mermaid line {
+  stroke: var(--text-normal, #dcddde) !important;
+  stroke-width: 1.75px !important;
+}
+
+/* Brighten all Mermaid arrowheads and markers inside <defs> */
+.mermaid defs marker path,
+.mermaid marker path,
+.mermaid .marker,
+.mermaid .arrowheadPath {
+  fill: var(--text-normal, #dcddde) !important;
+  stroke: var(--text-normal, #dcddde) !important;
+}
+
+/* Ensure edge labels have a readable dark background instead of white */
+.mermaid .edgeLabel,
+.mermaid .edgeLabel rect,
+.mermaid .labelBkg {
+  background-color: var(--background-primary, #1e2729) !important;
+  fill: var(--background-primary, #1e2729) !important;
+  color: var(--text-normal, #dcddde) !important;
+}

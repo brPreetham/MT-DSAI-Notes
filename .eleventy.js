@@ -860,7 +860,22 @@ module.exports = function(eleventyConfig) {
     }
   });
   eleventyConfig.addWatchTarget(FAVICON_SOURCE);
-  eleventyConfig.addPlugin(faviconsPlugin, { outputDir: "dist" });
+  // eleventyConfig.addPlugin(faviconsPlugin, { outputDir: "dist" });
+
+  const fs = require("fs");
+  const path = require("path");
+
+  eleventyConfig.on("eleventy.before", () => {
+    fs.mkdirSync("dist", { recursive: true });
+    if (fs.existsSync("src/site/favicon.svg")) {
+      fs.copyFileSync("src/site/favicon.svg", "dist/favicon.svg");
+    }
+  });
+
+  eleventyConfig.addAsyncShortcode("favicons", async function () {
+    return `<link rel="icon" type="image/svg+xml" href="/favicon.svg">`;
+  });
+
   eleventyConfig.addPlugin(tocPlugin, {
     ul: true,
     tags: ["h1", "h2", "h3", "h4", "h5", "h6"],
