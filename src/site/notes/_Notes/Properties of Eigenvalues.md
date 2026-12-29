@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/notes/properties-of-eigenvalues/","tags":["#MTech","#DSAI","#AMES"],"created":"2026-12-29T16:26:03.974+05:30","updated":"2026-12-29T16:26:03.975+05:30","dg-note-properties":{"Semester":["Sem 1"],"Subject":["AMES"],"Session":["Session 05"],"Module":["16. Linear Algebra – Spectral Theory "],"SubModule":["02."],"Status":["Done"],"DueDate":null,"tags":["#MTech","#DSAI","#AMES"],"aliases":null}}
+{"dg-publish":true,"permalink":"/notes/properties-of-eigenvalues/","tags":["#MTech","#DSAI","#AMES"],"created":"2026-12-29T16:26:03.974+05:30","updated":"2026-12-29T17:04:34.192+05:30","dg-note-properties":{"Semester":["Sem 1"],"Subject":["AMES"],"Session":["Session 05"],"Module":["16. Linear Algebra – Spectral Theory "],"SubModule":["02."],"Status":["Done"],"DueDate":null,"tags":["#MTech","#DSAI","#AMES"],"aliases":null}}
 ---
 
 # Abstract
@@ -22,7 +22,7 @@
 
 The number of eigen values for a transformation is called multiplicity 
 AM - Algebraic Multiplicity = Number of root values of $lambda$
-GM - Geometric Multiplicity = Number of LI eigen $vectors$
+GM - Geometric Multiplicity = Number of LI eigen vectors
 
 Each eigen value is associated with an eigen vector
 
@@ -35,7 +35,7 @@ When an Eigen Value repeats (so AM($lambda$) > 1), it **might** or **might NOT**
 | --- | ----------------------- | ------------------------------------------------------------------------ | ------------------------------------------------------------------------- |
 | 1   | Trace Identity          | $sum_(i=1) ^ n λ_i = "tr" (A) = sum_(i=1) ^ n a_(i i)$                   | **Use 1 & 2 to do a good quick check<br>after computing eigen values**    |
 | 2   | Determinant identity    | $∏_(i=1) ^ n λ_i = det(A)$                                               | Any $lambda = 0 ⟹ det(A) = 0 ⟹$<br>Singular A $==>$ Non-invertible matrix |
-| 3   | Multiplicity Inequality | $1 <=AM(lambda) <= GM(lamda)$                                            |                                                                           |
+| 3   | Multiplicity Inequality | $1 <="AM"(lambda) <= "GM"(lambda)$                                       |                                                                           |
 | 4   | Matrix Power            | A^k v  =  lambda ^k v                                                    |                                                                           |
 | 5   | Matrix Inverse          | A^(-1) v  =  lambda ^(-1) v                                              |                                                                           |
 | 6   | Matrix Scalar Shift     | (A + c I )v  =  (lambda +c) v                                            |                                                                           |

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/notes/determinants-properties-and-invertibility/","tags":["#MTech","#DSAI","#AMES"],"created":"2026-12-29T16:26:03.449+05:30","updated":"2026-12-29T16:26:03.450+05:30","dg-note-properties":{"Semester":["Sem 1"],"Subject":["AMES"],"Session":["Session 03"],"Module":["14. Linear Algebra – Computational Mechanics "],"SubModule":["07."],"Status":["Done"],"DueDate":null,"tags":["#MTech","#DSAI","#AMES"],"aliases":null}}
+{"dg-publish":true,"permalink":"/notes/determinants-properties-and-invertibility/","tags":["#MTech","#DSAI","#AMES"],"created":"2026-12-29T16:26:03.449+05:30","updated":"2026-12-29T17:19:41.182+05:30","dg-note-properties":{"Semester":["Sem 1"],"Subject":["AMES"],"Session":["Session 03"],"Module":["14. Linear Algebra – Computational Mechanics "],"SubModule":["07."],"Status":["Done"],"DueDate":null,"tags":["#MTech","#DSAI","#AMES"],"aliases":null}}
 ---
 
 # Abstract
@@ -147,11 +147,11 @@ Any of the following conditions => 0 determinant.
 > A,B  (nxn) matrices with n >= 2. What identies hold good for A and B.
 > a. $det(A^2 B^2) = det(A B) ^2$
 > b. $det(A + B) = det(A) +det(B)$
-> c. $det(AB - BA) = 0$
+> c. $det(A B - B A) = 0$
 > b. $det(A^2 + B^2) = det(A)^2 +det(B)^2$
 > 
 > Answer:
-> a. $det(A^2B^2) = det(A^2)det(B^2) = det(A)^2  det(B)^2 = (det(A)det(B))^2 = det(AB)^2$
+> a. $det(A^2 B^2) = det(A^2) det(B^2) = det(A)^2  det(B)^2 = (det(A) det(B))^2 = det(A B)^2$
  
 
 > [!example] Example

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/notes/matrix-rank-and-solution-structure/","tags":["#MTech","#DSAI","#AMES"],"created":"2026-12-29T16:26:03.777+05:30","updated":"2026-12-29T16:26:03.780+05:30","dg-note-properties":{"Semester":["Sem 1"],"Subject":["AMES"],"Session":["Session 03"],"Module":["14. Linear Algebra – Computational Mechanics "],"SubModule":["05."],"Status":["Done"],"DueDate":null,"tags":["#MTech","#DSAI","#AMES"],"aliases":null}}
+{"dg-publish":true,"permalink":"/notes/matrix-rank-and-solution-structure/","tags":["#MTech","#DSAI","#AMES"],"created":"2026-12-29T16:26:03.777+05:30","updated":"2026-12-29T17:14:15.025+05:30","dg-note-properties":{"Semester":["Sem 1"],"Subject":["AMES"],"Session":["Session 03"],"Module":["14. Linear Algebra – Computational Mechanics "],"SubModule":["05."],"Status":["Done"],"DueDate":null,"tags":["#MTech","#DSAI","#AMES"],"aliases":null}}
 ---
 
 # Abstract
@@ -86,5 +86,5 @@
 # References
 Derived From ::  
 Related To ::  
-Leads To ::  [[The Four fundamental sub-spaces\|The Four fundamental sub-spaces]]  [[_Notes/Determinants\|Determinants]]
+Leads To ::  [[_Notes/The Four  Fundamental Subspaces\|The Four  Fundamental Subspaces]]  [[_Notes/Determinants\|Determinants]]
 Opposes ::  

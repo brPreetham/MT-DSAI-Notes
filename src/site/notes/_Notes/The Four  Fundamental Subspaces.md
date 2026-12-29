@@ -1,11 +1,11 @@
 ---
-{"dg-publish":true,"permalink":"/notes/the-four-fundamental-subspaces/","tags":["#MTech","#DSAI","#AMES"],"created":"2026-12-29T16:26:04.137+05:30","updated":"2026-12-29T16:26:04.138+05:30","dg-note-properties":{"Semester":["Sem 1"],"Subject":["AMES"],"Session":["Session 05"],"Module":["15. Linear Algebra – Vector Space Geometry "],"SubModule":["05."],"Status":["Done"],"DueDate":null,"tags":["#MTech","#DSAI","#AMES"],"aliases":null}}
+{"dg-publish":true,"permalink":"/notes/the-four-fundamental-subspaces/","tags":["#MTech","#DSAI","#AMES"],"created":"2026-12-29T16:26:04.137+05:30","updated":"2026-12-29T17:15:21.433+05:30","dg-note-properties":{"Semester":["Sem 1"],"Subject":["AMES"],"Session":["Session 05"],"Module":["15. Linear Algebra – Vector Space Geometry "],"SubModule":["05."],"Status":["Done"],"DueDate":null,"tags":["#MTech","#DSAI","#AMES"],"aliases":null}}
 ---
 
 # Abstract
 
 > [!Abstract] The Four  Fundamental Subspaces
-> Every matrix $A in RR^(mxn)$ naturally defines **four core vector subspaces**
+> Every matrix $A in RR^(m times n)$ naturally defines **four core vector subspaces**
 > - Two subspaces  belonging in **Input space** $RR^n$ 
 > - Two subspaces  belonging in **Output space** $RR^m$ 
 >

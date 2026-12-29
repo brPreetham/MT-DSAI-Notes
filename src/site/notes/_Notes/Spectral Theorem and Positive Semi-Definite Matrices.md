@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/notes/spectral-theorem-and-positive-semi-definite-matrices/","tags":["#MTech","#DSAI","#AMES"],"created":"2026-12-29T16:26:04.081+05:30","updated":"2026-12-29T16:26:04.082+05:30","dg-note-properties":{"Semester":["Sem 1"],"Subject":["AMES"],"Session":["Session 05"],"Module":["16. Linear Algebra – Spectral Theory "],"SubModule":null,"Status":["Done"],"DueDate":null,"tags":["#MTech","#DSAI","#AMES"],"aliases":null}}
+{"dg-publish":true,"permalink":"/notes/spectral-theorem-and-positive-semi-definite-matrices/","tags":["#MTech","#DSAI","#AMES"],"created":"2026-12-29T16:26:04.081+05:30","updated":"2026-12-29T17:17:41.765+05:30","dg-note-properties":{"Semester":["Sem 1"],"Subject":["AMES"],"Session":["Session 05"],"Module":["16. Linear Algebra – Spectral Theory "],"SubModule":null,"Status":["Done"],"DueDate":null,"tags":["#MTech","#DSAI","#AMES"],"aliases":null}}
 ---
 
 # Abstract
@@ -73,8 +73,9 @@
 | --- | ------------------------ | -------------------------------------------- | ---------------------------------------------------------- |
 | 1   | Eigen Value Test         | Non Negative eigen Values<br>$lambda_i >= 0$ | Positive eigen Values<br>$lambda_i > 0$                    |
 | 2   | Quadratic Form Test      | $x^T A x >=0$                                | $x^T A x >0$                                               |
-| 3   | Gram Matrix Factor Test  | A =$B^TB$ for some matrix B                  | A =$B^TB$ for Full Rank matrix B                           |
+| 3   | Gram Matrix Factor Test  | A =$B^T B$ for some matrix B                 | A =$B^T B$ for Full Rank matrix B                          |
 | 4   | Leading Principle Minors | -                                            | IFF determinants of top k x k<br>sub-matrices are positive |
+|     |                          |                                              |                                                            |
 
 
 ---
